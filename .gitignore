@@ -1,0 +1,37 @@
+
+# Dataset - never upload to GitHub
+data/
+dataset/
+datasets/
+*.csv
+*.parquet
+*.rar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ML model artifacts
+*.joblib
+*.pkl
+*.onnx
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
