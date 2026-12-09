@@ -1,6 +1,6 @@
 
 import { useBackendMonitor } from "../hooks/useBackendMonitor";
-import "./BackendStatus.css";
+import "./css/BackendStatus.css";
 
 function BackendStatus() {
   const { status } = useBackendMonitor();
