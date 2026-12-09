@@ -26,6 +26,7 @@ import ScanHistory from "./components/ScanHistory";
 
 import { scanURL } from "./services/scanService";
 import { getScanHistory } from "./services/historyService";
+import BackendStatus from "./components/BackendStatus";
 
 import type {
   ScanResult as ScanResultType,
@@ -246,7 +247,7 @@ useEffect(() => {
               <span className="status-indicator" />
               <span>AI ENGINE</span>
             </div>
-
+            <BackendStatus />
             {user ? (
               <span className="user-email">
                 {user.email}
